@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <circle cx="24" cy="24" r="24" fill="#fb923c" opacity="0.2"/>
+  <circle cx="24" cy="24" r="24" fill="none" stroke="#fb923c" stroke-width="1.5" opacity="0.4"/>
+  <text x="24" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="#fb923c">ST</text>
+</svg>

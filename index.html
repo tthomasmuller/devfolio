@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta -->
+  <title id="meta-title">Portfolio — Developer &amp; Creator</title>
+  <meta name="description" id="meta-description" content="Full-stack developer crafting fast, accessible, and beautiful digital experiences." />
+  <meta name="keywords" content="desenvolvedor, portfolio, desenvolvedor web, frontend, backend, engenheiro de software, .NET, Node.js, JavaScript" />
+  <meta name="author" id="meta-author" content="Your Name" />
+  <link rel="canonical" id="meta-canonical" href="https://yourportfolio.dev" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" id="og-title" content="Portfolio — Developer &amp; Creator" />
+  <meta property="og:description" id="og-description" content="Full-stack developer crafting fast, accessible, and beautiful digital experiences." />
+  <meta property="og:image" id="og-image" content="assets/og-image.png" />
+  <meta property="og:url" id="og-url" content="https://yourportfolio.dev" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" id="tw-title" content="Portfolio — Developer &amp; Creator" />
+  <meta name="twitter:description" id="tw-description" content="Full-stack developer crafting fast, accessible, and beautiful digital experiences." />
+  <meta name="twitter:image" id="tw-image" content="assets/og-image.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json" id="structured-data">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Your Name",
+    "url": "https://yourportfolio.dev",
+    "jobTitle": "Full-Stack Developer",
+    "description": "Full-stack developer crafting fast, accessible, and beautiful digital experiences."
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <header class="nav-header" id="nav-header" role="banner">
+    <nav class="nav-container" aria-label="Navegação principal">
+      <a href="#hero" class="nav-logo" id="nav-logo" aria-label="Início">
+        <span class="nav-logo-mark"></span>
+        <span class="nav-logo-text" id="nav-logo-text">YN</span>
+      </a>
+
+      <ul class="nav-links" role="list" id="nav-links">
+        <!-- Injected by JS -->
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema" title="Alternar tema">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="nav-mobile-toggle" id="nav-mobile-toggle" aria-label="Alternar menu mobile" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navegação mobile" aria-modal="true" hidden>
+      <ul class="mobile-menu-links" role="list" id="mobile-nav-links">
+        <!-- Injected by JS -->
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+    <section id="hero" class="section hero-section" aria-labelledby="hero-heading">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge reveal-up" id="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span id="hero-badge-text">Available for new projects</span>
+          </div>
+
+          <h1 class="hero-heading reveal-up delay-1" id="hero-heading">
+            <span id="hero-greeting">Hi, I'm</span>
+            <span class="hero-name text-gradient" id="hero-name">Alex Morgan</span>
+          </h1>
+
+          <p class="hero-title reveal-up delay-2" id="hero-title">
+            <!-- Injected by JS: typing animation -->
+          </p>
+
+          <p class="hero-description reveal-up delay-3" id="hero-description">
+            Full-stack developer crafting fast, accessible, and beautiful digital experiences that drive real-world results.
+          </p>
+
+          <div class="hero-cta reveal-up delay-4" id="hero-cta">
+            <!-- Injected by JS -->
+          </div>
+
+          <div class="hero-social reveal-up delay-5" id="hero-social">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-up delay-2" aria-hidden="true">
+          <div class="hero-avatar-wrapper">
+            <div class="hero-avatar-ring"></div>
+            <div class="hero-avatar-ring hero-avatar-ring--2"></div>
+            <img
+              class="hero-avatar"
+              id="hero-avatar"
+              src="assets/avatar-placeholder.svg"
+              alt="Profile photo of Alex Morgan"
+              width="320"
+              height="320"
+              loading="eager"
+            />
+          </div>
+          <div class="hero-floating-card hero-card-1 glass-card">
+            <span class="hero-card-icon" aria-hidden="true">⚡</span>
+            <div>
+              <div class="hero-card-value" id="hero-stat-1-value">5+</div>
+              <div class="hero-card-label" id="hero-stat-1-label">Years Experience</div>
+            </div>
+          </div>
+          <div class="hero-floating-card hero-card-2 glass-card">
+            <span class="hero-card-icon" aria-hidden="true">🚀</span>
+            <div>
+              <div class="hero-card-value" id="hero-stat-2-value">50+</div>
+              <div class="hero-card-label" id="hero-stat-2-label">Projects Shipped</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ABOUT
+    ═══════════════════════════════════════════ -->
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label" id="about-label">Sobre</span>
+          <h2 class="section-title" id="about-heading">A pessoa por trás do código</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image-col reveal-left">
+            <div class="about-image-wrapper">
+              <img
+                class="about-image"
+                id="about-image"
+                src="assets/about-placeholder.svg"
+                alt="Alex Morgan working"
+                width="480"
+                height="560"
+                loading="lazy"
+              />
+              <div class="about-image-accent" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="about-content-col reveal-right">
+            <div class="about-text" id="about-text">
+              <!-- Injected by JS -->
+            </div>
+
+            <div class="about-highlights" id="about-highlights">
+              <!-- Injected by JS -->
+            </div>
+
+            <a href="#" class="btn btn-outline" id="about-resume-btn" download>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SKILLS
+    ═══════════════════════════════════════════ -->
+    <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+      <div class="skills-bg-blob" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label" id="skills-label">Expertise</span>
+          <h2 class="section-title" id="skills-heading">Habilidades &amp; Tecnologias</h2>
+          <p class="section-subtitle" id="skills-subtitle">Ferramentas e tecnologias que uso para dar vida às ideias.</p>
+        </div>
+
+        <div class="skills-categories" id="skills-categories">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         PROJECTS
+    ═══════════════════════════════════════════ -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label" id="projects-label">Trabalho</span>
+          <h2 class="section-title" id="projects-heading">Projetos em Destaque</h2>
+          <p class="section-subtitle" id="projects-subtitle">Uma seleção de projetos dos quais me orgulho.</p>
+        </div>
+
+        <div class="projects-filter reveal-up" id="projects-filter" role="group" aria-label="Filtrar projetos">
+          <!-- Injected by JS -->
+        </div>
+
+        <div class="projects-grid" id="projects-grid" role="list">
+          <!-- Injected by JS -->
+        </div>
+
+        <div class="section-cta reveal-up">
+          <a href="#" class="btn btn-ghost" id="projects-more-btn">
+            Ver todos os projetos
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         EXPERIENCE
+    ═══════════════════════════════════════════ -->
+    <section id="experience" class="section experience-section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label" id="experience-label">Carreira</span>
+          <h2 class="section-title" id="experience-heading">Experiência</h2>
+          <p class="section-subtitle" id="experience-subtitle">Minha jornada profissional até agora.</p>
+        </div>
+
+        <div class="timeline" id="timeline" role="list">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TESTIMONIALS
+    ═══════════════════════════════════════════ -->
+    <section id="testimonials" class="section testimonials-section" aria-labelledby="testimonials-heading">
+      <div class="testimonials-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label" id="testimonials-label">Depoimentos</span>
+          <h2 class="section-title" id="testimonials-heading">O que dizem</h2>
+          <p class="section-subtitle" id="testimonials-subtitle">Palavras de clientes e colaboradores com quem trabalhei.</p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonials-grid" role="list">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CONTACT
+    ═══════════════════════════════════════════ -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-info reveal-left">
+            <span class="section-label" id="contact-label">Contato</span>
+            <h2 class="section-title" id="contact-heading">Vamos construir algo juntos</h2>
+            <p class="contact-description" id="contact-description">
+              Tem um projeto em mente ou quer discutir uma oportunidade? Adoraria ouvir de você.
+            </p>
+
+            <div class="contact-links" id="contact-links">
+              <!-- Injected by JS -->
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper reveal-right">
+            <form class="contact-form glass-card" id="contact-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="form-name">Nome</label>
+                <input class="form-input" type="text" id="form-name" name="name" placeholder="João Silva" required autocomplete="name" />
+                <span class="form-error" id="form-name-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="form-email">Email</label>
+                <input class="form-input" type="email" id="form-email" name="email" placeholder="joao@empresa.com" required autocomplete="email" />
+                <span class="form-error" id="form-email-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="form-subject">Assunto</label>
+                <input class="form-input" type="text" id="form-subject" name="subject" placeholder="Consulta sobre projeto" required />
+                <span class="form-error" id="form-subject-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="form-message">Mensagem</label>
+                <textarea class="form-input form-textarea" id="form-message" name="message" rows="5" placeholder="Conte-me sobre seu projeto..." required></textarea>
+                <span class="form-error" id="form-message-error" role="alert"></span>
+              </div>
+
+              <button class="btn btn-primary btn-full" type="submit" id="form-submit">
+                <span class="btn-text">Enviar Mensagem</span>
+                <span class="btn-loader" aria-hidden="true"></span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+
+              <div class="form-success" id="form-success" role="status" hidden>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Mensagem enviada! Retornarei em breve.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo" id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" aria-label="Voltar ao topo">
+            <span class="nav-logo-mark"></span>
+            <span class="nav-logo-text" id="footer-logo-text">YN</span>
+          </a>
+          <p class="footer-tagline" id="footer-tagline">Construindo a web, um pixel de cada vez.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+          <ul class="footer-links" role="list" id="footer-links">
+            <!-- Injected by JS -->
+          </ul>
+        </nav>
+
+        <div class="footer-social" id="footer-social">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright" id="footer-copyright">
+          <!-- Injected by JS -->
+        </p>
+        <p class="footer-credit">
+          Desenvolvido com cuidado
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
